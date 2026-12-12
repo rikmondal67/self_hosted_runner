@@ -1,0 +1,7 @@
+services:
+  github-self-hosted-runner:
+    build: .
+    ports:
+      - "8000:3000"
+
+    restart: unless-stopped
