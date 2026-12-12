@@ -10,9 +10,9 @@ jobs:
     runs-on: self-hosted
 
     steps:
-      - name: Pull and Deploy
+      - name: self_hosted_server
         run: |
-          set -e
-          cd ~/IICNITDGP_Website
+          set -e 
+          cd ~/self_hosted_runner
           git pull --ff-only origin main
-          docker compose --env-file .env.docker up -d --build
+          docker compose up -d --build
