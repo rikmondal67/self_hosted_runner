@@ -5,7 +5,7 @@ const PORT = 3000;
 
 app.get('/',(req,res)=>{
     res.status(200).json({
-        version:'v2',
+        version:'v3',
         data:'container is healthy'
     })
 })
